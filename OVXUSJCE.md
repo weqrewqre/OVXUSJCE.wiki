@@ -1,0 +1,3 @@
+This is an exciting and challenging observation app designed for players who seek to exercise their observation and reaction speed. At the beginning, you will be faced with a series of pictures, which are neatly arranged on the screen, accompanied by a tense countdown. In the urgency of the countdown, you need to concentrate and quickly remember the position of each picture. When the countdown ends, you will enter the critical transformation stage, in which the positions of two pictures will change randomly. Your task is to accurately find the picture whose position has changed within a limited time.
+
+# **Email:[oiufdsafklwjer@icloud.com](mailto:oiufdsafklwjer@icloud.com)**
